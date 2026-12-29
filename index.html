@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VibeCheck — More Than Just A Quiz. Discover your personality, mood, music and next challenge.">
+  <title>VibeCheck — Discover Your Vibe!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VibeCheck home"><span class="brand-mark">✦</span> vibecheck<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#personality" class="nav-link">Personality</a>
+      <a href="#mood" class="nav-link">Mood</a>
+      <a href="#music" class="nav-link">Music</a>
+      <a href="#challenge" class="nav-link">Challenges</a>
+      <a href="#my-vibe" class="nav-link nav-cta">My Vibe ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> YOUR LITTLE SPACE TO RESET & RECONNECT</div>
+        <h1>Discover the<br><span class="gradient-text">vibe that’s</span><br>uniquely you.</h1>
+        <p class="hero-description">A little quiz, a mood check, your kind of music and fun challenges. Get to know yourself, one vibe at a time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#personality">Find my vibe <span>→</span></a>
+          <a class="text-link" href="#mood">Check my mood <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><i>🌷</i><i>🎧</i><i>🧸</i></span><span>Made for curious minds & good vibes.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-sun">☀️</div>
+        <div class="hero-card hero-card-main"><span class="sticker">✦</span><div class="hero-emoji">🪩</div><h3>What's your<br>current vibe?</h3><p>Let's find out together.</p><span class="mini-pill">YOUR VIBE, YOUR RULES</span></div>
+        <div class="floating-note note-one">💗 good energy only</div>
+        <div class="floating-note note-two">🎧 press play</div>
+        <div class="floating-star">✳</div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div><span>✦</span> MORE THAN JUST A QUIZ</div><p>Explore yourself. Embrace your mood. Make today count.</p><span class="strip-smiley">☺</span>
+    </section>
+
+    <section class="section-wrap explore-section" id="explore">
+      <div class="section-heading"><div><div class="eyebrow">YOUR VIBE JOURNEY</div><h2>Pick your <span class="gradient-text">adventure.</span></h2></div><p>Four little ways to check in with yourself and add a little fun to your day.</p></div>
+      <div class="feature-grid">
+        <a class="feature-card feature-lilac" href="#personality"><span class="feature-icon">🧩</span><span class="feature-number">01 / KNOW YOURSELF</span><h3>Personality Quiz</h3><p>Discover the traits that make you, YOU.</p><span class="feature-arrow">↗</span></a>
+        <a class="feature-card feature-peach" href="#mood"><span class="feature-icon">🌈</span><span class="feature-number">02 / CHECK IN</span><h3>Mood Checker</h3><p>Pause for a moment. How are you feeling?</p><span class="feature-arrow">↗</span></a>
+        <a class="feature-card feature-yellow" href="#music"><span class="feature-icon">🎧</span><span class="feature-number">03 / PRESS PLAY</span><h3>Music Vibe</h3><p>Find a soundtrack for your current vibe.</p><span class="feature-arrow">↗</span></a>
+        <a class="feature-card feature-mint" href="#challenge"><span class="feature-icon">🎯</span><span class="feature-number">04 / TRY SOMETHING</span><h3>Random Challenge</h3><p>Step out of your routine with a tiny challenge.</p><span class="feature-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="module-section section-wrap" id="personality">
+      <div class="module-heading"><div><div class="eyebrow">01 — KNOW YOURSELF</div><h2>Your personality, <span class="gradient-text">your superpower.</span></h2><p>Answer these quick questions and discover your Vibe Type.</p></div><span class="big-emoji">🧩</span></div>
+      <div class="module-card quiz-layout">
+        <div class="quiz-side"><span class="side-icon">✨</span><h3>There’s no right or wrong answer.</h3><p>Just choose what feels most like you. Be honest, be yourself!</p><div class="side-decoration">✳</div></div>
+        <div class="quiz-content">
+          <div class="progress-row"><span id="quizProgressText">Question 1 of 5</span><span id="quizProgressPercent">20%</span></div>
+          <div class="progress-track"><div id="quizProgressBar" class="progress-fill"></div></div>
+          <div id="quizArea" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="module-section section-wrap mood-section" id="mood">
+      <div class="module-heading"><div><div class="eyebrow">02 — CHECK IN WITH YOU</div><h2>How's your <span class="gradient-text">heart today?</span></h2><p>Every feeling is welcome here. Pick the mood that describes you right now.</p></div><span class="big-emoji">🌈</span></div>
+      <div class="mood-grid" id="moodChoices">
+        <button class="mood-option" data-mood="Happy"><span>😄</span><b>Happy</b><small>Feeling good</small></button>
+        <button class="mood-option" data-mood="Sad"><span>🥺</span><b>Sad</b><small>A little low</small></button>
+        <button class="mood-option" data-mood="Tired"><span>😴</span><b>Tired</b><small>Need a break</small></button>
+        <button class="mood-option" data-mood="Stressed"><span>😵‍💫</span><b>Stressed</b><small>Mind is busy</small></button>
+        <button class="mood-option" data-mood="Excited"><span>🤩</span><b>Excited</b><small>Full of energy</small></button>
+        <button class="mood-option" data-mood="Calm"><span>😌</span><b>Calm</b><small>Feeling peaceful</small></button>
+      </div>
+      <div class="mood-result module-card hidden" id="moodResult" aria-live="polite"></div>
+    </section>
+
+    <section class="module-section section-wrap music-section" id="music">
+      <div class="module-heading"><div><div class="eyebrow">03 — FIND YOUR SOUND</div><h2>Life needs a <span class="gradient-text">soundtrack.</span></h2><p>Choose a music vibe and find a playlist to match your moment.</p></div><span class="big-emoji">🎧</span></div>
+      <div class="music-tabs" id="musicChoices">
+        <button class="music-tab active" data-vibe="Happy">☀️ Happy</button>
+        <button class="music-tab" data-vibe="Chill">☁️ Chill</button>
+        <button class="music-tab" data-vibe="Sad">🌧️ Sad</button>
+        <button class="music-tab" data-vibe="Energetic">⚡ Energetic</button>
+        <button class="music-tab" data-vibe="Focus">🪴 Focus</button>
+      </div>
+      <div class="music-result module-card" id="musicResult" aria-live="polite"></div>
+      <p class="tiny-note">Music links open search results on YouTube. You can switch the links to your preferred Spotify playlists.</p>
+    </section>
+
+    <section class="module-section section-wrap challenge-section" id="challenge">
+      <div class="module-heading"><div><div class="eyebrow">04 — MAKE A LITTLE MAGIC</div><h2>A tiny challenge, <span class="gradient-text">a fresh start.</span></h2><p>Choose a category. We'll give you one small challenge to try!</p></div><span class="big-emoji">🎯</span></div>
+      <div class="challenge-categories" id="challengeCategories">
+        <button class="challenge-category creative" data-category="Creative"><span>🎨</span><b>Creative</b><small>Make something</small></button>
+        <button class="challenge-category selfcare" data-category="Self-Care"><span>🫧</span><b>Self-Care</b><small>Take a breather</small></button>
+        <button class="challenge-category adventure" data-category="Adventure"><span>🗺️</span><b>Adventure</b><small>Try something new</small></button>
+        <button class="challenge-category social" data-category="Social"><span>💌</span><b>Social</b><small>Connect with someone</small></button>
+      </div>
+      <div id="challengeResult" class="challenge-result module-card hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="section-wrap profile-section" id="my-vibe">
+      <div class="profile-card">
+        <div class="profile-copy"><div class="eyebrow">YOUR PERSONAL VIBE SPACE</div><h2>Little things add up<br>to <span class="gradient-text">big growth.</span></h2><p>Your quiz result, latest mood and completed challenges will be saved here on this device.</p><button class="btn btn-light" id="refreshProfile">Refresh my card ↻</button></div>
+        <div class="profile-summary" id="profileSummary" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span> vibecheck<span class="brand-dot">.</span></a><p>More Than Just A Quiz ✨</p><span>Made with curiosity & good vibes.</span></footer>
+</body>
+</html>
